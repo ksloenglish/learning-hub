@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"Learning Hub"},{"path":"/#/r/:id","title":"Open material"}]}
+{"routes":[{"path":"/","title":"Learning Hub"},{"path":"/#/r/:id","title":"Open material"},{"path":"/s1","title":"S1 materials"},{"path":"/s2","title":"S2 materials"},{"path":"/s3","title":"S3 materials"},{"path":"/s4","title":"S4 materials"},{"path":"/s5","title":"S5 materials"},{"path":"/s6","title":"S6 materials"}]}
