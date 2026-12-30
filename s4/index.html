@@ -53,8 +53,7 @@
       padding: 16px 24px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      justify-content: flex-start;
     }
     .brand {
       display: inline-flex;
@@ -89,24 +88,6 @@
       color: var(--muted);
       margin-top: 2px;
     }
-    .topbar-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 10px;
-      background: var(--teal);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-      transition: background 0.16s ease, transform 0.16s ease;
-      white-space: nowrap;
-    }
-    .topbar-btn:hover {
-      background: var(--teal-dark);
-      transform: translateY(-1px);
-    }
     main {
       flex: 1;
       display: flex;
@@ -116,12 +97,12 @@
     }
     .card {
       width: 100%;
-      max-width: 680px;
+      max-width: 620px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 24px;
       box-shadow: var(--shadow);
-      padding: 40px 38px 34px;
+      padding: 40px 38px 36px;
     }
     .badge {
       display: inline-flex;
@@ -144,7 +125,7 @@
     }
     h1 {
       margin: 18px 0 14px;
-      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-size: clamp(1.85rem, 4vw, 2.45rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.15;
@@ -178,19 +159,10 @@
     }
     .url-box {
       margin: 24px 0 22px;
-      padding: 14px 16px;
+      padding: 14px 18px;
       border-radius: 14px;
       background: var(--surface-soft);
       border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .url-meta {
-      min-width: 0;
-      flex: 1 1 220px;
     }
     .url-label {
       font-size: 0.72rem;
@@ -198,11 +170,11 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
     .url-value {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 1rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--teal);
       word-break: break-all;
@@ -211,41 +183,18 @@
     .url-value:hover {
       text-decoration: underline;
     }
-    .copy-btn {
-      appearance: none;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 9px 14px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
-    .copy-btn:hover {
-      border-color: var(--teal);
-      background: var(--teal-soft);
-      color: var(--teal-dark);
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
     .cta-primary {
-      flex: 1 1 240px;
+      width: 100%;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 15px 22px;
+      padding: 16px 24px;
       border-radius: 12px;
       background: var(--teal);
       color: #ffffff;
       text-decoration: none;
-      font-size: 1rem;
+      font-size: 1.02rem;
       font-weight: 700;
       transition: background 0.16s ease, transform 0.16s ease;
     }
@@ -253,66 +202,14 @@
       background: var(--teal-dark);
       transform: translateY(-1px);
     }
-    .cta-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 15px 18px;
-      border-radius: 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--ink);
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 600;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
-    .cta-secondary:hover {
-      border-color: var(--teal);
-      color: var(--teal-dark);
-      background: var(--teal-soft);
-    }
-    .divider {
-      border: 0;
-      border-top: 1px solid var(--border);
-      margin: 22px 0 18px;
-    }
-    .quick-label {
-      margin: 0 0 12px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 54px;
-      padding: 9px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 700;
-      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
-    }
-    .pill:hover, .pill-active {
-      border-color: var(--teal);
-      background: var(--teal);
-      color: #ffffff;
-    }
     .tip {
-      margin: 20px 0 0;
-      font-size: 0.85rem;
+      margin: 22px 0 0;
+      font-size: 0.88rem;
       color: var(--muted);
-      line-height: 1.5;
+      line-height: 1.55;
+    }
+    .tip strong {
+      color: var(--ink);
     }
     footer {
       border-top: 1px solid var(--border);
@@ -333,10 +230,6 @@
       .topbar-inner {
         padding: 14px 16px;
       }
-      .topbar-btn {
-        padding: 8px 12px;
-        font-size: 0.82rem;
-      }
       .card {
         padding: 28px 22px 26px;
         border-radius: 20px;
@@ -354,7 +247,6 @@
           <div class="brand-sub">By K S Lo English</div>
         </div>
       </a>
-      <a class="topbar-btn" href="https://hub.kslo.net/">Visit hub.kslo.net</a>
     </div>
   </header>
 
@@ -362,39 +254,21 @@
     <section class="card" aria-labelledby="moved-heading">
       <div class="badge"><span class="badge-dot" aria-hidden="true"></span> We have moved</div>
       <h1 id="moved-heading">Learning Hub has a <span class="underline">new home</span>.</h1>
-      <p class="lead" id="context-note">You opened a bookmarked link for <strong>S4 materials</strong> on the old GitHub Pages address.</p>
+      <p class="lead" id="context-note">You opened a bookmarked link for <strong>S4 materials</strong> on our old GitHub Pages address.</p>
       <p class="lead">
         All S1–S6 exercises, videos, study tools, and school login for students and teachers are now live at
-        <strong>hub.kslo.net</strong>. Please update your bookmarks and head over to the new website below.
+        <strong>hub.kslo.net</strong>. Please update your bookmarks and visit our new website below.
       </p>
 
       <div class="url-box">
-        <div class="url-meta">
-          <div class="url-label">New Learning Hub Address</div>
-          <a id="target-url-text" class="url-value" href="https://hub.kslo.net/s4">https://hub.kslo.net/s4</a>
-        </div>
-        <button id="copy-btn" class="copy-btn" type="button">Copy link</button>
+        <div class="url-label">New Learning Hub Address</div>
+        <a id="target-url-text" class="url-value" href="https://hub.kslo.net/s4">https://hub.kslo.net/s4</a>
       </div>
 
-      <div class="actions">
-        <a id="primary-cta" class="cta-primary" href="https://hub.kslo.net/s4">
-          <span id="primary-cta-label">Open S4 materials on hub.kslo.net</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="cta-secondary" href="https://hub.kslo.net/school-login">School login</a>
-      </div>
-
-      <hr class="divider" />
-      <p class="quick-label">Or jump straight to your level on hub.kslo.net:</p>
-      <nav class="pills" aria-label="Choose your level on the new Learning Hub">
-        <a class="pill" href="https://hub.kslo.net/s1">S1</a>
-          <a class="pill" href="https://hub.kslo.net/s2">S2</a>
-          <a class="pill" href="https://hub.kslo.net/s3">S3</a>
-          <a class="pill pill-active" href="https://hub.kslo.net/s4">S4</a>
-          <a class="pill" href="https://hub.kslo.net/s5">S5</a>
-          <a class="pill" href="https://hub.kslo.net/s6">S6</a>
-        <a class="pill" href="https://hub.kslo.net/">All levels</a>
-      </nav>
+      <a id="primary-cta" class="cta-primary" href="https://hub.kslo.net/s4">
+        <span id="primary-cta-label">Go to S4 on hub.kslo.net</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
 
       <p class="tip">
         <strong>Students &amp; teachers:</strong> Please bookmark <strong>https://hub.kslo.net</strong> so you can reach Learning Hub directly next time.
@@ -411,7 +285,7 @@
       var BASE = 'https://hub.kslo.net';
       var defaultTarget = 'https://hub.kslo.net/s4';
       var target = defaultTarget;
-      var label = 'Open S4 materials on hub.kslo.net';
+      var label = 'Go to S4 on hub.kslo.net';
       var noteHtml = null;
 
       try {
@@ -426,22 +300,22 @@
         if (materialMatch) {
           target = BASE + '/r/' + encodeURIComponent(materialMatch[1]);
           label = 'Open this material on hub.kslo.net';
-          noteHtml = 'You opened a saved material or QR link on the old GitHub Pages address.';
+          noteHtml = 'You opened a saved material or QR link on our old GitHub Pages address.';
         } else if (levelMatch) {
           var lvl = levelMatch[1];
           target = BASE + '/s' + lvl;
-          label = 'Open S' + lvl + ' materials on hub.kslo.net';
-          noteHtml = 'You opened a bookmarked link for <strong>S' + lvl + ' materials</strong> on the old GitHub Pages address.';
+          label = 'Go to S' + lvl + ' on hub.kslo.net';
+          noteHtml = 'You opened a bookmarked link for <strong>S' + lvl + ' materials</strong> on our old GitHub Pages address.';
         } else if (loginMatch) {
           var loginPath = loginMatch[1].toLowerCase();
           target = BASE + '/' + loginPath;
-          label = 'Open School login on hub.kslo.net';
-          noteHtml = 'You opened a bookmarked login link on the old GitHub Pages address.';
+          label = 'Go to Learning Hub (hub.kslo.net)';
+          noteHtml = 'You opened a bookmarked login link on our old GitHub Pages address.';
         } else if (adminMatch) {
           var adminPath = adminMatch[1].toLowerCase();
           target = BASE + '/' + adminPath;
-          label = 'Open Teacher workspace on hub.kslo.net';
-          noteHtml = 'You opened a bookmarked teacher workspace link on the old GitHub Pages address.';
+          label = 'Go to Learning Hub (hub.kslo.net)';
+          noteHtml = 'You opened a bookmarked teacher workspace link on our old GitHub Pages address.';
         }
       } catch (e) {
         target = defaultTarget;
@@ -458,23 +332,6 @@
       if (ctaLink) ctaLink.href = target;
       if (ctaLabel) ctaLabel.textContent = label;
       if (noteHtml && contextNote) contextNote.innerHTML = noteHtml;
-
-      var copyBtn = document.getElementById('copy-btn');
-      if (copyBtn) {
-        copyBtn.addEventListener('click', function () {
-          var textToCopy = target === BASE + '/' ? BASE : target;
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(textToCopy).then(function () {
-              copyBtn.textContent = 'Copied!';
-              setTimeout(function () { copyBtn.textContent = 'Copy link'; }, 2000);
-            }).catch(function () {
-              window.prompt('Copy the new Learning Hub link:', textToCopy);
-            });
-          } else {
-            window.prompt('Copy the new Learning Hub link:', textToCopy);
-          }
-        });
-      }
     })();
   </script>
 </body>
