@@ -1,33 +1,479 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#087F73" />
-<meta name="description" content="English exercises, videos and learning resources for S5 students, shared by K S Lo English teachers." />
-<title>S5 materials — Learning Hub — K S Lo English</title>
-<link rel="canonical" href="https://ksloenglish.github.io/learning-hub/s5/" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="S5 materials — Learning Hub — K S Lo English" />
-<meta property="og:description" content="English exercises, videos and learning resources for S5 students, shared by K S Lo English teachers." />
-<meta property="og:site_name" content="K S Lo English Learning Hub" />
-<meta property="og:url" content="https://ksloenglish.github.io/learning-hub/s5/" />
-<meta property="og:image" content="https://ksloenglish.github.io/learning-hub/brand/learning-hub-social-800e616ceb78.jpg" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="675" />
-<meta property="og:image:alt" content="K S Lo English logo beside Learning Hub. and By K S LO ENGLISH" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="S5 materials — Learning Hub — K S Lo English" />
-<meta name="twitter:description" content="English exercises, videos and learning resources for S5 students, shared by K S Lo English teachers." />
-<meta name="twitter:image" content="https://ksloenglish.github.io/learning-hub/brand/learning-hub-social-800e616ceb78.jpg" />
-<meta name="twitter:image:alt" content="K S Lo English logo beside Learning Hub. and By K S LO ENGLISH" />
-<link rel="icon" type="image/png" href="/learning-hub/brand/kslo-english.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="/learning-hub/assets/student-yXAabPR3.js"></script>
-  <link rel="stylesheet" crossorigin href="/learning-hub/assets/student-Dc-o0ta3.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S5 Materials Moved — Learning Hub — K S Lo English</title>
+  <meta name="description" content="The K S Lo English Learning Hub has moved to https://hub.kslo.net. Please update your bookmarks and visit the new website." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://hub.kslo.net/s5" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Learning Hub Has Moved — K S Lo English" />
+  <meta property="og:description" content="The K S Lo English Learning Hub is now at https://hub.kslo.net. Please update your bookmarks." />
+  <meta property="og:url" content="https://hub.kslo.net/" />
+  <meta property="og:image" content="https://ksloenglish.github.io/learning-hub/brand/learning-hub-social-800e616ceb78.jpg" />
+  <link rel="icon" type="image/png" href="/learning-hub/brand/kslo-english.png" />
+  <style>
+    :root {
+      --bg: #f8f9f6;
+      --surface: #ffffff;
+      --surface-soft: #f2f5f1;
+      --border: #e3e7e0;
+      --ink: #171c1b;
+      --muted: #525d5a;
+      --teal: #0f766e;
+      --teal-dark: #0b5c56;
+      --teal-soft: #e6f4f1;
+      --coral: #ff8668;
+      --shadow: 0 18px 45px rgba(23, 28, 27, 0.07), 0 2px 8px rgba(23, 28, 27, 0.04);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+    .topbar {
+      width: 100%;
+      background: rgba(248, 249, 246, 0.92);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: block;
+      object-fit: cover;
+    }
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .brand-title .dot {
+      color: var(--coral);
+    }
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .topbar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--teal);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.16s ease, transform 0.16s ease;
+      white-space: nowrap;
+    }
+    .topbar-btn:hover {
+      background: var(--teal-dark);
+      transform: translateY(-1px);
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px 56px;
+    }
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 40px 38px 34px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+    h1 {
+      margin: 18px 0 14px;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .underline {
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+    }
+    .underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 7px;
+      background: var(--coral);
+      opacity: 0.75;
+      border-radius: 999px;
+      z-index: -1;
+    }
+    .lead {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      line-height: 1.62;
+      color: var(--muted);
+    }
+    .lead strong {
+      color: var(--ink);
+    }
+    .url-box {
+      margin: 24px 0 22px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .url-meta {
+      min-width: 0;
+      flex: 1 1 220px;
+    }
+    .url-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .url-value {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--teal);
+      word-break: break-all;
+      text-decoration: none;
+    }
+    .url-value:hover {
+      text-decoration: underline;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .copy-btn:hover {
+      border-color: var(--teal);
+      background: var(--teal-soft);
+      color: var(--teal-dark);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .cta-primary {
+      flex: 1 1 240px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 22px;
+      border-radius: 12px;
+      background: var(--teal);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 700;
+      transition: background 0.16s ease, transform 0.16s ease;
+    }
+    .cta-primary:hover {
+      background: var(--teal-dark);
+      transform: translateY(-1px);
+    }
+    .cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .cta-secondary:hover {
+      border-color: var(--teal);
+      color: var(--teal-dark);
+      background: var(--teal-soft);
+    }
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 22px 0 18px;
+    }
+    .quick-label {
+      margin: 0 0 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 54px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+    .pill:hover, .pill-active {
+      border-color: var(--teal);
+      background: var(--teal);
+      color: #ffffff;
+    }
+    .tip {
+      margin: 20px 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 24px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 540px) {
+      .topbar-inner {
+        padding: 14px 16px;
+      }
+      .topbar-btn {
+        padding: 8px 12px;
+        font-size: 0.82rem;
+      }
+      .card {
+        padding: 28px 22px 26px;
+        border-radius: 20px;
+      }
+    }
+  </style>
 </head>
-<body><div id="root"></div></body>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://hub.kslo.net/" aria-label="Go to Learning Hub at hub.kslo.net">
+        <img src="/learning-hub/brand/kslo-english.png" alt="K S Lo English logo" width="40" height="40" />
+        <div>
+          <div class="brand-title">Learning Hub<span class="dot">.</span></div>
+          <div class="brand-sub">By K S Lo English</div>
+        </div>
+      </a>
+      <a class="topbar-btn" href="https://hub.kslo.net/">Visit hub.kslo.net</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="moved-heading">
+      <div class="badge"><span class="badge-dot" aria-hidden="true"></span> We have moved</div>
+      <h1 id="moved-heading">Learning Hub has a <span class="underline">new home</span>.</h1>
+      <p class="lead" id="context-note">You opened a bookmarked link for <strong>S5 materials</strong> on the old GitHub Pages address.</p>
+      <p class="lead">
+        All S1–S6 exercises, videos, study tools, and school login for students and teachers are now live at
+        <strong>hub.kslo.net</strong>. Please update your bookmarks and head over to the new website below.
+      </p>
+
+      <div class="url-box">
+        <div class="url-meta">
+          <div class="url-label">New Learning Hub Address</div>
+          <a id="target-url-text" class="url-value" href="https://hub.kslo.net/s5">https://hub.kslo.net/s5</a>
+        </div>
+        <button id="copy-btn" class="copy-btn" type="button">Copy link</button>
+      </div>
+
+      <div class="actions">
+        <a id="primary-cta" class="cta-primary" href="https://hub.kslo.net/s5">
+          <span id="primary-cta-label">Open S5 materials on hub.kslo.net</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="cta-secondary" href="https://hub.kslo.net/school-login">School login</a>
+      </div>
+
+      <hr class="divider" />
+      <p class="quick-label">Or jump straight to your level on hub.kslo.net:</p>
+      <nav class="pills" aria-label="Choose your level on the new Learning Hub">
+        <a class="pill" href="https://hub.kslo.net/s1">S1</a>
+          <a class="pill" href="https://hub.kslo.net/s2">S2</a>
+          <a class="pill" href="https://hub.kslo.net/s3">S3</a>
+          <a class="pill" href="https://hub.kslo.net/s4">S4</a>
+          <a class="pill pill-active" href="https://hub.kslo.net/s5">S5</a>
+          <a class="pill" href="https://hub.kslo.net/s6">S6</a>
+        <a class="pill" href="https://hub.kslo.net/">All levels</a>
+      </nav>
+
+      <p class="tip">
+        <strong>Students &amp; teachers:</strong> Please bookmark <strong>https://hub.kslo.net</strong> so you can reach Learning Hub directly next time.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 <a href="https://hub.kslo.net/">K S Lo English</a>. All Rights Reserved.
+  </footer>
+
+  <script>
+    (function () {
+      var BASE = 'https://hub.kslo.net';
+      var defaultTarget = 'https://hub.kslo.net/s5';
+      var target = defaultTarget;
+      var label = 'Open S5 materials on hub.kslo.net';
+      var noteHtml = null;
+
+      try {
+        var rawPath = window.location.pathname.replace(/^\/learning-hub\/?/i, '/');
+        var rawHash = (window.location.hash || '').replace(/^#\/?/, '/');
+
+        var materialMatch = /^\/r\/([a-zA-Z0-9_-]{4,64})\/?$/.exec(rawHash) || /^\/r\/([a-zA-Z0-9_-]{4,64})\/?$/.exec(rawPath);
+        var levelMatch = /^\/s([1-6])\/?$/i.exec(rawPath) || /^\/s([1-6])\/?$/i.exec(rawHash);
+        var loginMatch = /^\/(teacher-login|school-login)\/?$/i.exec(rawPath) || /^\/(teacher-login|school-login)\/?$/i.exec(rawHash);
+        var adminMatch = /^\/(admin(?:\/(?:upload|materials|users))?)\/?$/i.exec(rawPath) || /^\/(admin(?:\/(?:upload|materials|users))?)\/?$/i.exec(rawHash);
+
+        if (materialMatch) {
+          target = BASE + '/r/' + encodeURIComponent(materialMatch[1]);
+          label = 'Open this material on hub.kslo.net';
+          noteHtml = 'You opened a saved material or QR link on the old GitHub Pages address.';
+        } else if (levelMatch) {
+          var lvl = levelMatch[1];
+          target = BASE + '/s' + lvl;
+          label = 'Open S' + lvl + ' materials on hub.kslo.net';
+          noteHtml = 'You opened a bookmarked link for <strong>S' + lvl + ' materials</strong> on the old GitHub Pages address.';
+        } else if (loginMatch) {
+          var loginPath = loginMatch[1].toLowerCase();
+          target = BASE + '/' + loginPath;
+          label = 'Open School login on hub.kslo.net';
+          noteHtml = 'You opened a bookmarked login link on the old GitHub Pages address.';
+        } else if (adminMatch) {
+          var adminPath = adminMatch[1].toLowerCase();
+          target = BASE + '/' + adminPath;
+          label = 'Open Teacher workspace on hub.kslo.net';
+          noteHtml = 'You opened a bookmarked teacher workspace link on the old GitHub Pages address.';
+        }
+      } catch (e) {
+        target = defaultTarget;
+      }
+
+      var urlLink = document.getElementById('target-url-text');
+      var ctaLink = document.getElementById('primary-cta');
+      var ctaLabel = document.getElementById('primary-cta-label');
+      var contextNote = document.getElementById('context-note');
+      if (urlLink) {
+        urlLink.href = target;
+        urlLink.textContent = target === BASE + '/' ? BASE : target;
+      }
+      if (ctaLink) ctaLink.href = target;
+      if (ctaLabel) ctaLabel.textContent = label;
+      if (noteHtml && contextNote) contextNote.innerHTML = noteHtml;
+
+      var copyBtn = document.getElementById('copy-btn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var textToCopy = target === BASE + '/' ? BASE : target;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).then(function () {
+              copyBtn.textContent = 'Copied!';
+              setTimeout(function () { copyBtn.textContent = 'Copy link'; }, 2000);
+            }).catch(function () {
+              window.prompt('Copy the new Learning Hub link:', textToCopy);
+            });
+          } else {
+            window.prompt('Copy the new Learning Hub link:', textToCopy);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
 </html>
